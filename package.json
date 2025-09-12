@@ -7,7 +7,7 @@
     "jsondiffpatch-cli": "./bin/jsondiffpatch-cli"
   },
   "dependencies": {
-    "jsondiffpatch": "^0.3.11"
+    "jsondiffpatch": "^0.7.2"
   },
   "devDependencies": {},
   "scripts": {
